@@ -1,7 +1,7 @@
 # Implemented Features
-LOGIN ||
+View Appointment List ||
 User:   Patient  ||
-Priority lavel : High ||
-Date : dec 8 , 4.08 pm ||
-Description : As a patient , I want to create profile so that i can enroll myself in the system   ||
-Checklist : An OTP is sent to users mobile and confirmation mail in registered email 
+Priority lavel : Medium ||
+Date : dec 9 , 4.08 pm ||
+Description : As a  patient , i want to View appointment list so that I can keep track my appointments   ||
+Checklist : The system should display appointment time , date and doctor lists 
