@@ -1,7 +1,7 @@
 # Implemented Features
-Book Appointment ||
+Cance Appointment ||
 User:   Patient  ||
-Priority lavel : High ||
-Date : dec 9 , 6.08 pm ||
-Description : As a patient , i want to Book an appointments so that I can consult with selected doctor   ||
-Checklist : User must select a doctor, date and time  to book an appointment and the system should confirm the booking and notify by email and mobile successful booking
+Priority lavel : medium ||
+Date : dec 11 , 6.08 pm ||
+Description : As a patient , i want to Cancle appointments so that  I can cancel an appointment   ||
+Checklist : A confirmation message appears and appointment status should be updated 
