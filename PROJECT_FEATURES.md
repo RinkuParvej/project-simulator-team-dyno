@@ -1,7 +1,7 @@
 # Implemented Features
-LOGIN ||
+Book Appointment ||
 User:   Patient  ||
 Priority lavel : High ||
-Date : dec 8 , 4.08 pm ||
-Description : As a patient , I want to create profile so that i can enroll myself in the system   ||
-Checklist : An OTP is sent to users mobile and confirmation mail in registered email 
+Date : dec 9 , 6.08 pm ||
+Description : As a patient , i want to Book an appointments so that I can consult with selected doctor   ||
+Checklist : User must select a doctor, date and time  to book an appointment and the system should confirm the booking and notify by email and mobile successful booking
