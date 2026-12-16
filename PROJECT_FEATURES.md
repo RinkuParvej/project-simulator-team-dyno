@@ -10,6 +10,23 @@ Date : Jan 7,2026
 Description : As a doctor , I want to view patient medical history so that I can understand the patients previous medical information
 checklist : The system  should display the selected patient accessible medical and appointment history  
 # Implemented Features
+Generate Reports 
+User: Admin
+Priority level: Medium
+Date: 07/12/2026 23:30
+Description: As an Administrator,I want to generate clinic operation reports,So that I can monitor clinic activities and system performance.
+Checklist: system makes reports containing relevant appointment
+
+
+Add new doctors
+User: Admin
+Priority level: High
+Date: 08/12/2026 23:30
+Description: As: An Administrator
+I want to: Register new doctors in the system
+So that: The system can maintain an updated database of registered doctors and their professional information.
+Checklist: Administrator must input required doctor information and receive a notification of successful registration
+
 1.
 Communicate Patient Updates to Doctors||
 User:  Caregiver  ||
