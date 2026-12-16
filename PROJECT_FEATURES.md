@@ -39,6 +39,14 @@ So that: I can oversee appointment activities and track patient visits efficient
 Checklist: The system should display an appointment table containing patient, doctor, date, time and status
 
 
+Update Doctor Information
+User: Admin
+Priority level: Medium
+Date: 07/12/2026 23:30
+Description: As an Administrator,I want to update doctor information,So that I can maintain accurate and up-to-date doctor profiles.
+Checklist: The system should display updated doctor information
+
+
 1.
 Communicate Patient Updates to Doctors||
 User:  Caregiver  ||
@@ -73,5 +81,7 @@ Priority lavel : medium ||
 Date : dec 11 , 6.08 pm ||
 Description : As a patient , i want to Cancle appointments so that  I can cancel an appointment   ||
 Checklist : A confirmation message appears and appointment status should be updated 
+dev
+
 
 dev
