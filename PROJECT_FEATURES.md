@@ -27,9 +27,21 @@ Priority lavel : High ||
 Date : jan 7,2027 , 3.56 pm ||
 Description : As a Caregiver, I want to update patient health information so that relevant health observations are recorded.
 Checklist : Save updated health observations under the patient's medical record. 
+ Features/ReceiveAppointmentReminders/Siam
+
+
+
+3.
+Receive Appointment Reminders
+User: Caregiver  ||
+Priority lavel : Medium ||
+Date : jan 7,2027 , 3.56 pm ||
+Description : As a Caregiver, I want to receive appointment reminders so that I can remind the patient about upcoming consultations
+Checklist : Send reminders for authorized upcoming appointments.
 Cance Appointment ||
 User:   Patient  ||
 Priority lavel : medium ||
 Date : dec 11 , 6.08 pm ||
 Description : As a patient , i want to Cancle appointments so that  I can cancel an appointment   ||
 Checklist : A confirmation message appears and appointment status should be updated 
+dev
