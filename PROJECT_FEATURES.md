@@ -16,3 +16,13 @@ Priority lavel : High ||
 Date : jan 7,2027 , 3.56 pm ||
 Description : As a Caregiver, I want to update patient health information so that relevant health observations are recorded.
 Checklist : Save updated health observations under the patient's medical record. 
+
+
+
+3.
+Receive Appointment Reminders
+User: Caregiver  ||
+Priority lavel : Medium ||
+Date : jan 7,2027 , 3.56 pm ||
+Description : As a Caregiver, I want to receive appointment reminders so that I can remind the patient about upcoming consultations
+Checklist : Send reminders for authorized upcoming appointments.
