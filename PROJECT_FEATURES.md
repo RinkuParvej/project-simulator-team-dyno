@@ -10,6 +10,7 @@ Date : Jan 7,2026
 Description : As a doctor , I want to view patient medical history so that I can understand the patients previous medical information
 checklist : The system  should display the selected patient accessible medical and appointment history  
 # Implemented Features
+
 Generate Reports 
 User: Admin
 Priority level: Medium
@@ -26,6 +27,17 @@ Description: As: An Administrator
 I want to: Register new doctors in the system
 So that: The system can maintain an updated database of registered doctors and their professional information.
 Checklist: Administrator must input required doctor information and receive a notification of successful registration
+
+
+Minor appointments
+User: Admin
+Priority level: High
+Date: 08/12/2026 23:30
+Description: As: An Administrator
+I want to: Monitor and manage clinic appointments
+So that: I can oversee appointment activities and track patient visits efficiently.
+Checklist: The system should display an appointment table containing patient, doctor, date, time and status
+
 
 1.
 Communicate Patient Updates to Doctors||
@@ -61,4 +73,5 @@ Priority lavel : medium ||
 Date : dec 11 , 6.08 pm ||
 Description : As a patient , i want to Cancle appointments so that  I can cancel an appointment   ||
 Checklist : A confirmation message appears and appointment status should be updated 
+
 dev
