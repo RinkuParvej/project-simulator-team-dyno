@@ -1,7 +1,7 @@
 # Implemented Features
-LOGIN ||
-User:   Patient  ||
+Communicate Patient Updates to Doctors||
+User:   Caregiver  ||
 Priority lavel : High ||
-Date : dec 8 , 4.08 pm ||
-Description : As a patient , I want to create profile so that i can enroll myself in the system   ||
-Checklist : An OTP is sent to users mobile and confirmation mail in registered email 
+Date : jan 7,2027 , 3.56 pm ||
+Description : As a Caregiver,I want to communicate patient updates to doctors so that they can stay informed about the patient's care and condition.
+Checklist : Submit patient updates to the assigned doctor.
