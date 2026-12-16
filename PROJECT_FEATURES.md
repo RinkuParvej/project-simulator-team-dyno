@@ -1,4 +1,16 @@
+# Implemented Features 
+
+Label : Doctor , priority : medium 
+Date : Jan 7,3.56pm, 2026
+Description : As a doctor , I want to manage my availability so  that I  can book appointment during my available consultation hours 
+Checklist: the system should save the available date and time slots display them to patient 
+Description : As a doctor , I want to update my information so  that I  can correct or update my professional details 
+Checklist: update information should be saved and displayed in the system 
+Date : Jan 7,2026
+Description : As a doctor , I want to view patient medical history so that I can understand the patients previous medical information
+checklist : The system  should display the selected patient accessible medical and appointment history  
 # Implemented Features
+
 Generate Reports 
 User: Admin
 Priority level: Medium
@@ -25,4 +37,29 @@ Description: As: An Administrator
 I want to: Monitor and manage clinic appointments
 So that: I can oversee appointment activities and track patient visits efficiently.
 Checklist: The system should display an appointment table containing patient, doctor, date, time and status
+
+
+1.
+Communicate Patient Updates to Doctors||
+User:  Caregiver  ||
+Priority lavel : High ||
+Date : jan 7,2027 , 3.56 pm ||
+Description : As a Caregiver,I want to communicate patient updates to doctors so that they can stay informed about the patient's care and condition.
+Checklist : Submit patient updates to the assigned doctor.
+
+
+
+2.
+Update Patient Health Information
+User: Caregiver  ||
+Priority lavel : High ||
+Date : jan 7,2027 , 3.56 pm ||
+Description : As a Caregiver, I want to update patient health information so that relevant health observations are recorded.
+Checklist : Save updated health observations under the patient's medical record. 
+Cance Appointment ||
+User:   Patient  ||
+Priority lavel : medium ||
+Date : dec 11 , 6.08 pm ||
+Description : As a patient , i want to Cancle appointments so that  I can cancel an appointment   ||
+Checklist : A confirmation message appears and appointment status should be updated 
 
