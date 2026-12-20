@@ -1,4 +1,4 @@
-# Implemented Features 
+﻿# Implemented Features 
 
 Label : Doctor , priority : medium 
 Date : Jan 7,3.56pm, 2026
@@ -85,3 +85,13 @@ dev
 
 
 dev
+
+
+
+# Implemented Features
+User:   Receptionist  
+Priority lavel : medium 
+Date : jan 7 , 3.56 pm 
+Description : As a Receptionist I want to View the list of registered patients So that I can access registered patient information whenever needed
+Checklist : The system should display a patient list with relevant information and search functionally
+
