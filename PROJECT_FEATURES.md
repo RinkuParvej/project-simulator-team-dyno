@@ -95,3 +95,11 @@ Date : jan 7 , 3.56 pm
 Description : As a Receptionist I want to View the list of registered patients So that I can access registered patient information whenever needed
 Checklist : The system should display a patient list with relevant information and search functionally
 
+
+
+User:   Receptionist  
+Priority lavel : high 
+Date : jan 7 , 3.56 pm 
+Description : As a Receptionist, I want to book patient appointments so that I can help patients schedule consultations with doctors.
+Checklist : Select patient, doctor, date and available time with options to confirm, reschedule or cancel appointments.
+
