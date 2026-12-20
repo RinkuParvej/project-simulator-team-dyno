@@ -103,3 +103,10 @@ Date : jan 7 , 3.56 pm
 Description : As a Receptionist, I want to book patient appointments so that I can help patients schedule consultations with doctors.
 Checklist : Select patient, doctor, date and available time with options to confirm, reschedule or cancel appointments.
 
+
+User:   Receptionist  
+Priority lavel : medium 
+Date : jan 7 , 3.56 pm 
+Description : As a Receptionist, I want to update doctor schedules so that accurate availability information is maintained.
+Checklist : Update doctor availability and display revised schedules to patients and staff.
+
